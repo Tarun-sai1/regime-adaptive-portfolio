@@ -2,7 +2,7 @@
 
 **A Hybrid HMM–Reinforcement Learning Framework for Dynamic Asset Management**
 
-[![Live Dashboard](https://img.shields.io/badge/Dashboard-Live-brightgreen?style=for-the-badge)](https://regime-adaptive-portfolio.onrender.com)
+[![Live Dashboard](https://img.shields.io/badge/Dashboard-Live-brightgreen?style=for-the-badge)](https://regime-portfolio-dashboard.onrender.com)
 
 ---
 
